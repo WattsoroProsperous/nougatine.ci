@@ -334,7 +334,7 @@ ul {
     position: relative;
 }
 
-.logo-mobile {
+.logo-img {
     width: 55px;
     height: 55px;
     border-radius: 12px;
@@ -342,35 +342,16 @@ ul {
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
     border: 2px solid rgba(255, 255, 255, 0.2);
     transition: all 0.3s ease;
+    object-fit: cover;
 }
 
-.logo-mobile:hover {
+.logo-img:hover {
     transform: scale(1.05);
     box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
 }
 
-#header.scrolled .logo-mobile {
+#header.scrolled .logo-img {
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
-    border-color: transparent;
-}
-
-.logo-desktop {
-    display: none;
-    height: 55px;
-    width: auto;
-    border-radius: 10px;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
-    border: 2px solid rgba(255, 255, 255, 0.2);
-    transition: all 0.3s ease;
-}
-
-.logo-desktop:hover {
-    transform: scale(1.02);
-    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
-}
-
-#header.scrolled .logo-desktop {
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
     border-color: transparent;
 }
 
@@ -2335,15 +2316,10 @@ section {
     }
 
     /* Logo Mobile */
-    .logo-mobile {
-        display: block;
+    .logo-img {
         width: 45px;
         height: 45px;
         border-radius: 10px;
-    }
-
-    .logo-desktop {
-        display: none !important;
     }
 
     /* Hamburger Button */
@@ -3260,13 +3236,10 @@ section {
     }
 }
 
-/* Large screens */
+/* Large screens - Logo sizing */
 @media (min-width: 1025px) {
-    .logo-mobile {
-        display: none;
-    }
-
-    .logo-desktop {
-        display: block;
+    .logo-img {
+        width: 60px;
+        height: 60px;
     }
 }
