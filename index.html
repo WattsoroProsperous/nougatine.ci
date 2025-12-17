@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <meta name="description" content="Nougatine - Boulangerie, Pâtisserie Fine, Salon de Thé à Abidjan. Découvrez nos créations artisanales et savourez l'excellence.">
+    <meta name="keywords" content="boulangerie, pâtisserie, salon de thé, Abidjan, Nougatine, croissants, gâteaux, viennoiseries">
+    <title>Nougatine | Boulangerie, Pâtisserie Fine, Salon de Thé</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css?v=17">
+    <link rel="icon" type="image/webp" href="assets/logo tablette and desktop.webp">
+</head>
+<body>
+    <!-- Écran de chargement -->
+    <div id="loader" class="loader">
+        <div class="loader-bg"></div>
+        <div class="loader-content">
+            <div class="loader-logo-wrapper">
+                <img src="assets/logo mobile.jpg" alt="Nougatine" class="loader-logo">
+                <svg class="loader-circle" viewBox="0 0 100 100">
+                    <circle cx="50" cy="50" r="45"></circle>
+                </svg>
+            </div>
+            <div class="loader-text-wrapper">
+                <span class="loader-brand">Nougatine</span>
+                <span class="loader-tagline">L'art de la gourmandise</span>
+            </div>
+            <div class="loader-progress">
+                <div class="loader-progress-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <header id="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <a href="#" class="logo">
+                    <img src="assets/logo mobile.jpg" alt="Nougatine" class="logo-mobile">
+                    <img src="assets/logo tablette and desktop.webp" alt="Nougatine" class="logo-desktop">
+                </a>
+                <button class="nav-toggle" aria-label="Menu">
+                    <span class="hamburger"></span>
+                </button>
+                <ul class="nav-menu">
+                    <li><a href="#accueil" class="nav-link">Accueil</a></li>
+                    <li><a href="#about" class="nav-link">À Propos</a></li>
+                    <li><a href="#menu" class="nav-link">Nos Créations</a></li>
+                    <li class="nav-dropdown">
+                        <a href="#" class="nav-link dropdown-toggle">Traiteur <i class="fas fa-chevron-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="canapes.html">Les Canapés</a></li>
+                            <li><a href="mini-viennoiseries.html">Mini Viennoiseries</a></li>
+                            <li><a href="mini-patisseries.html">Mini Pâtisseries</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#gallery" class="nav-link">Galerie</a></li>
+                    <li><a href="#locations" class="nav-link">Nos Boutiques</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="hero">
+        <div class="hero-slider">
+            <div class="hero-slide active">
+                <img src="assets/hero-bg.webp" alt="Nougatine Salon" class="hero-bg critical-image">
+            </div>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-particles"></div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <i class="fas fa-award"></i>
+                <span>Excellence Artisanale</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="hero-title-line">Nougatine</span>
+            </h1>
+            <p class="hero-subtitle">Boulangerie, Pâtisserie Fine, Salon de Thé</p>
+            <div class="hero-divider">
+                <span></span>
+                <i class="fas fa-croissant"></i>
+                <span></span>
+            </div>
+            <p class="hero-tagline">L'art de la gourmandise à Abidjan</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary btn-glow">
+                    <span>Découvrir nos créations</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="#locations" class="btn btn-glass">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Nous trouver</span>
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="hero-stat">
+                    <div class="hero-stat-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="hero-stat-content">
+                        <span class="hero-stat-number">5.0</span>
+                        <span class="hero-stat-label">Google Reviews</span>
+                    </div>
+                </div>
+                <div class="hero-stat-divider"></div>
+                <div class="hero-stat">
+                    <div class="hero-stat-icon">
+                        <i class="fas fa-birthday-cake"></i>
+                    </div>
+                    <div class="hero-stat-content">
+                        <span class="hero-stat-number">50+</span>
+                        <span class="hero-stat-label">Créations</span>
+                    </div>
+                </div>
+                <div class="hero-stat-divider"></div>
+                <div class="hero-stat">
+                    <div class="hero-stat-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <div class="hero-stat-content">
+                        <span class="hero-stat-number">10K+</span>
+                        <span class="hero-stat-label">Clients heureux</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <a href="#about" class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span>Découvrir</span>
+        </a>
+    </section>
+
+    <!-- À Propos Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <img src="assets/about us.webp" alt="Nos créations" class="critical-image" loading="eager">
+                </div>
+                <div class="about-content">
+                    <span class="section-label">Notre Histoire</span>
+                    <h2 class="section-title">L'Excellence Artisanale</h2>
+                    <p>Chez <strong>Nougatine</strong>, nous perpétuons la tradition de la boulangerie et pâtisserie française avec passion et savoir-faire. Chaque jour, nos artisans créent des merveilles gustatives pour éveiller vos sens.</p>
+                    <p>De nos viennoiseries croustillantes à nos pâtisseries raffinées, en passant par notre salon de thé chaleureux, nous vous invitons à vivre une expérience gourmande unique au cœur d'Abidjan.</p>
+                    <div class="about-features">
+                        <div class="feature">
+                            <i class="fas fa-bread-slice"></i>
+                            <span>Produits Frais</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-award"></i>
+                            <span>Qualité Premium</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-heart"></i>
+                            <span>Fait avec Amour</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Équipe Section -->
+    <section class="team">
+        <div class="container">
+            <div class="team-grid">
+                <div class="team-content">
+                    <span class="section-label">Notre Équipe</span>
+                    <h2 class="section-title">Des Artisans Passionnés</h2>
+                    <p>Notre équipe dévouée vous accueille chaque jour avec le sourire. Formés aux meilleures techniques, nos boulangers et pâtissiers mettent leur expertise au service de votre plaisir gustatif.</p>
+                    <a href="#contact" class="btn btn-primary">Rejoignez-nous</a>
+                </div>
+                <div class="team-image">
+                    <img src="assets/notre equipe.jpg" alt="Notre équipe" class="lazy-image" data-src="assets/notre equipe.jpg">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Nos Services</span>
+                <h2 class="section-title">Ce que nous offrons</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-croissant"></i>
+                    </div>
+                    <h3>Boulangerie</h3>
+                    <p>Pains artisanaux, viennoiseries croustillantes et gourmandises fraîches chaque matin.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-birthday-cake"></i>
+                    </div>
+                    <h3>Pâtisserie Fine</h3>
+                    <p>Créations raffinées, gâteaux sur mesure et douceurs pour tous vos moments précieux.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-mug-hot"></i>
+                    </div>
+                    <h3>Salon de Thé</h3>
+                    <p>Un espace cosy pour déguster nos créations accompagnées de boissons chaudes ou fraîches.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3>Traiteur & Livraison</h3>
+                    <p>Service traiteur pour vos événements et livraison partout à Abidjan.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu / Créations Section -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Nos Délices</span>
+                <h2 class="section-title">Nos Créations</h2>
+                <p class="section-description">Découvrez notre sélection de gourmandises artisanales</p>
+            </div>
+
+            <!-- Menu Tabs -->
+            <div class="menu-tabs">
+                <button class="tab-btn active" data-tab="viennoiseries">Viennoiseries</button>
+                <button class="tab-btn" data-tab="patisseries">Pâtisseries</button>
+                <button class="tab-btn" data-tab="traiteur">Traiteur</button>
+            </div>
+
+            <!-- Viennoiseries -->
+            <div class="menu-content active" id="viennoiseries">
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <img src="assets/menu/MENU TRAITEUR/LES MINI VIENNOISERIES/Croissant au beurre.jpg" alt="Croissant au beurre" class="lazy-image">
+                        <h4>Croissant au Beurre</h4>
+                    </div>
+                    <div class="menu-item">
+                        <img src="assets/menu/MENU TRAITEUR/LES MINI VIENNOISERIES/Pain au chocolat.jpg" alt="Pain au chocolat" class="lazy-image">
+                        <h4>Pain au Chocolat</h4>
+                    </div>
+                    <div class="menu-item">
+                        <img src="assets/menu/MENU TRAITEUR/LES MINI VIENNOISERIES/Croissant aux amandes.jpg" alt="Croissant aux amandes" class="lazy-image">
+                        <h4>Croissant aux Amandes</h4>
+                    </div>
+                    <div class="menu-item">
+                        <img src="assets/menu/MENU TRAITEUR/LES MINI VIENNOISERIES/Chausson aux pommes.jpg" alt="Chausson aux pommes" class="lazy-image">
+                        <h4>Chausson aux Pommes</h4>
+                    </div>
+                    <div class="menu-item">
+                        <img src="assets/menu/MENU TRAITEUR/LES MINI VIENNOISERIES/Escargot raisins.jpg" alt="Escargot raisins" class="lazy-image">
+                        <h4>Escargot aux Raisins</h4>
+                    </div>
+                    <div class="menu-item">
+                        <img src="assets/menu/MENU TRAITEUR/LES MINI VIENNOISERIES/Brioche au sucre.jpg" alt="Brioche au sucre" class="lazy-image">
+                        <h4>Brioche au Sucre</h4>
+                    </div>
+                    <div class="menu-item">
+                        <img src="assets/menu/MENU TRAITEUR/LES MINI VIENNOISERIES/Croissant aux céréales.jpg" alt="Croissant aux céréales" class="lazy-image">
+                        <h4>Croissant aux Céréales</h4>
+                    </div>
+                    <div class="menu-item">
+                        <img src="assets/menu/MENU TRAITEUR/LES MINI VIENNOISERIES/Tarte aux pommes caramélisées.jpg" alt="Tarte aux pommes" class="lazy-image">
+                        <h4>Tarte aux Pommes</h4>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pâtisseries -->
+            <div class="menu-content" id="patisseries">
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <img src="assets/menu/MENU TRAITEUR/LES MINI PATISSERIES/Macaron.jpg" alt="Macarons" class="lazy-image">
+                        <h4>Macarons</h4>
+                    </div>
+                    <div class="menu-item">
+                        <img src="assets/menu/MENU TRAITEUR/LES MINI PATISSERIES/Tartelettes.jpg" alt="Tartelettes" class="lazy-image">
+                        <h4>Tartelettes</h4>
+                    </div>
+                    <div class="menu-item">
+                        <img src="assets/menu/MENU TRAITEUR/LES MINI PATISSERIES/Mini éclair.jpg" alt="Mini éclairs" class="lazy-image">
+                        <h4>Mini Éclairs</h4>
+                    </div>
+                    <div class="menu-item">
+                        <img src="assets/menu/MENU TRAITEUR/LES MINI PATISSERIES/mini chou.jpg" alt="Mini choux" class="lazy-image">
+                        <h4>Mini Choux</h4>
+                    </div>
+                    <div class="menu-item">
+                        <img src="assets/menu/MENU TRAITEUR/LES MINI PATISSERIES/Mini millefeuille vanill.jpg" alt="Millefeuille" class="lazy-image">
+                        <h4>Millefeuille Vanille</h4>
+                    </div>
+                    <div class="menu-item">
+                        <img src="assets/menu/MENU TRAITEUR/LES MINI PATISSERIES/Mini cheesecake fruits rouges.jpg" alt="Cheesecake" class="lazy-image">
+                        <h4>Cheesecake Fruits Rouges</h4>
+                    </div>
+                    <div class="menu-item">
+                        <img src="assets/menu/MENU TRAITEUR/LES MINI PATISSERIES/Mini opéra chocolat, café.jpg" alt="Opéra" class="lazy-image">
+                        <h4>Opéra Chocolat Café</h4>
+                    </div>
+                    <div class="menu-item">
+                        <img src="assets/menu/MENU TRAITEUR/LES MINI PATISSERIES/Panna cotta passion ou fruits rouges.jpg" alt="Panna Cotta" class="lazy-image">
+                        <h4>Panna Cotta</h4>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Traiteur -->
+            <div class="menu-content" id="traiteur">
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <img src="assets/menu/MENU TRAITEUR/Mini burger viande.jpeg" alt="Mini burger viande" class="lazy-image">
+                        <h4>Mini Burger Viande</h4>
+                    </div>
+                    <div class="menu-item">
+                        <img src="assets/menu/MENU TRAITEUR/Mini burger poulet.jpg" alt="Mini burger poulet" class="lazy-image">
+                        <h4>Mini Burger Poulet</h4>
+                    </div>
+                    <div class="menu-item">
+                        <img src="assets/menu/MENU TRAITEUR/Mini quiche lorraine porc ou bœuf.jpg" alt="Mini quiche" class="lazy-image">
+                        <h4>Mini Quiche Lorraine</h4>
+                    </div>
+                    <div class="menu-item">
+                        <img src="assets/menu/MENU TRAITEUR/Mini pizza.jpg" alt="Mini pizza" class="lazy-image">
+                        <h4>Mini Pizza</h4>
+                    </div>
+                    <div class="menu-item">
+                        <img src="assets/menu/MENU TRAITEUR/Mini brochettes de poulet.jpg" alt="Brochettes poulet" class="lazy-image">
+                        <h4>Mini Brochettes Poulet</h4>
+                    </div>
+                    <div class="menu-item">
+                        <img src="assets/menu/MENU TRAITEUR/Macaron au foie gras.jpg" alt="Macaron foie gras" class="lazy-image">
+                        <h4>Macaron Foie Gras</h4>
+                    </div>
+                    <div class="menu-item">
+                        <img src="assets/menu/MENU TRAITEUR/Mini croissant au poulet.jpg" alt="Mini croissant poulet" class="lazy-image">
+                        <h4>Mini Croissant Poulet</h4>
+                    </div>
+                    <div class="menu-item">
+                        <img src="assets/menu/MENU TRAITEUR/Navette au poulet.jpg" alt="Navette poulet" class="lazy-image">
+                        <h4>Navette au Poulet</h4>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-cta">
+                <a href="assets/menu/MENU NOUGATINE/menu nougatine.jpg" target="_blank" class="btn btn-primary">
+                    <i class="fas fa-file-pdf"></i> Voir le Menu Complet
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Livraison Banner -->
+    <section class="delivery-banner">
+        <div class="container">
+            <div class="delivery-content">
+                <img src="assets/adds/card livraison partout à abidjan.jpg" alt="Livraison" class="delivery-image lazy-image">
+                <div class="delivery-text">
+                    <h3>Livraison partout à Abidjan</h3>
+                    <p>Recevez vos gourmandises préférées directement chez vous</p>
+                    <a href="tel:+2250777777663" class="btn btn-primary">
+                        <i class="fas fa-phone"></i> Commander
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galerie Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Notre Univers</span>    
+                <h2 class="section-title">Galerie</h2>
+            </div>
+            <div class="gallery-grid">
+                <!-- Ligne 1-2: Grande image à gauche + 4 petites à droite -->
+                <div class="gallery-item large">
+                    <img src="assets/gallery/intererieur.jpg" alt="Intérieur Nougatine" class="lazy-image">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/gallery/Le petit déjeuné @nougatine_patisseriefine un instant de partage de convivialité et de plaisir...jpg" alt="Petit déjeuner" class="lazy-image">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/gallery/mini choux.jpg" alt="Choux" class="lazy-image">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/gallery/○FLAN PARISIEN○INTENSÉMENT VANILLE.webp" alt="Flan parisien" class="lazy-image">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/gallery/oeuf fermier.webp" alt="Oeuf fermier" class="lazy-image">
+                </div>
+                <!-- Ligne 3-4: 4 petites à gauche + Grande image à droite -->
+                <div class="gallery-item">
+                    <img src="assets/gallery/Le pain perdu de Nougatine, croustillant dehors, fondant dedans.jpg" alt="Pain perdu" class="lazy-image">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/gallery/Une part Difficile de dire non.webp" alt="Pâtisserie" class="lazy-image">
+                </div>
+                <div class="gallery-item large">
+                    <img src="assets/gallery/OPTEZ POUR NOTRE BAGEL SANDWICH.webp" alt="Bagel sandwich" class="lazy-image">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/gallery/paint au noix.jpg" alt="Pain aux noix" class="lazy-image">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/gallery/JOYEUSE ÉPIPHANIE.webp" alt="Galette des rois" class="lazy-image">
+                </div>
+                <!-- Ligne 5: 4 petites images -->
+                <div class="gallery-item">
+                    <img src="assets/gallery/VIVEZ CES FÊTES DIVINES AVEC LES CRÉATIONS NOUGATINE.webp" alt="Créations fêtes" class="lazy-image">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/gallery/Un petit-déj complet.jpg" alt="Petit-déjeuner complet" class="lazy-image">
+                </div>
+            </div>
+            <div class="gallery-cta">
+                <a href="https://www.instagram.com/nougatine_patisseriefine/" target="_blank" class="btn btn-secondary">
+                    <i class="fab fa-instagram"></i> Voir plus sur Instagram
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Carte de Fidélité Section -->
+    <section class="fidelity">
+        <div class="container">
+            <div class="fidelity-grid">
+                <div class="fidelity-image">
+                    <img src="assets/adds/fidelity card.jpg" alt="Carte de fidélité" class="lazy-image">
+                </div>
+                <div class="fidelity-content">
+                    <span class="section-label">Avantage Exclusif</span>
+                    <h2 class="section-title">Carte de Fidélité</h2>
+                    <p>Profitez de notre carte de fidélité <strong>100% gratuite</strong> ! Un moyen de paiement autonome et sans tracas pour profiter au mieux de nos douceurs dans tous nos magasins.</p>
+                    <ul class="fidelity-benefits">
+                        <li><i class="fas fa-check"></i> Paiement simplifié</li>
+                        <li><i class="fas fa-check"></i> Valable dans toutes nos boutiques</li>
+                        <li><i class="fas fa-check"></i> Offres exclusives</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary">Obtenir ma carte</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Locations Section -->
+    <section id="locations" class="locations">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Où nous trouver</span>
+                <h2 class="section-title">Nos Boutiques</h2>
+            </div>
+            <div class="locations-grid">
+                <div class="location-card">
+                    <div class="location-icon">
+                        <i class="fas fa-store"></i>
+                    </div>
+                    <h3>Nougatine Ivoire Trade Center</h3>
+                    <p class="location-address">Ivoire Trade Center, Abidjan</p>
+                    <a href="https://www.google.com/maps/place/Nougatine+Ivoire+Trade+Center/@5.3271096,-4.00209,17z" target="_blank" class="btn btn-outline">
+                        <i class="fas fa-map-marker-alt"></i> Voir sur Google Maps
+                    </a>
+                </div>
+                <div class="location-card">
+                    <div class="location-icon">
+                        <i class="fas fa-store"></i>
+                    </div>
+                    <h3>Nougatine VGE</h3>
+                    <p class="location-address">Immeuble le Massaï, Boulevard VGE, Marcory</p>
+                    <a href="https://www.google.com/maps/place/Nougatine+Patisserie+Fine,+V.G.E" target="_blank" class="btn btn-outline">
+                        <i class="fas fa-map-marker-alt"></i> Voir sur Google Maps
+                    </a>
+                </div>
+                <div class="location-card">
+                    <div class="location-icon">
+                        <i class="fas fa-store"></i>
+                    </div>
+                    <h3>Nougatine Zone 4</h3>
+                    <p class="location-address">Immeuble Premium, Rue Louis Lumiere</p>
+                    <a href="https://www.google.com/maps/place/NOUGATINE+ZONE+4" target="_blank" class="btn btn-outline">
+                        <i class="fas fa-map-marker-alt"></i> Voir sur Google Maps
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Horaires Section -->
+    <section class="hours">
+        <div class="container">
+            <div class="hours-content">
+                <div class="hours-info">
+                    <span class="section-label">Horaires</span>
+                    <h2 class="section-title">Quand nous visiter</h2>
+                    <div class="hours-schedule">
+                        <div class="schedule-item">
+                            <span class="day">Lundi - Dimanche</span>
+                            <span class="time">06:30 - 21:00</span>
+                        </div>
+                    </div>
+                    <p class="hours-note">Ouvert 7 jours sur 7 pour satisfaire toutes vos envies gourmandes !</p>
+                </div>
+                <div class="hours-image">
+                    <img src="assets/get.jpg" alt="Nougatine" class="lazy-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Contactez-nous</span>
+                <h2 class="section-title">Restons en contact</h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Téléphone</h4>
+                            <a href="tel:+2250777777663">07 77 77 76 63</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Email</h4>
+                            <a href="mailto:direction@nougatinepatisseriefine.com">direction@nougatinepatisseriefine.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-globe"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Site Web</h4>
+                            <a href="https://www.nougatinepatisseriefine.com/" target="_blank">www.nougatinepatisseriefine.com</a>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/nougatine_patisseriefine/" target="_blank" class="social-link" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://www.facebook.com/nougatinepatisseriefine" target="_blank" class="social-link" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://wa.me/2250777777663" target="_blank" class="social-link" aria-label="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Votre nom" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Votre email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" name="phone" placeholder="Votre téléphone">
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" placeholder="Votre message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <i class="fas fa-paper-plane"></i> Envoyer
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="assets/logo tablette and desktop.webp" alt="Nougatine" class="footer-logo">
+                    <p>Boulangerie, Pâtisserie Fine, Salon de Thé</p>
+                    <p class="footer-tagline">L'art de la gourmandise depuis Abidjan</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="#accueil">Accueil</a></li>
+                        <li><a href="#about">À Propos</a></li>
+                        <li><a href="#menu">Nos Créations</a></li>
+                        <li><a href="canapes.html">Les Canapés</a></li>
+                        <li><a href="mini-viennoiseries.html">Mini Viennoiseries</a></li>
+                        <li><a href="mini-patisseries.html">Mini Pâtisseries</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-phone"></i> 07 77 77 76 63</p>
+                    <p><i class="fas fa-envelope"></i> direction@nougatinepatisseriefine.com</p>
+                    <div class="footer-hours">
+                        <p><i class="fas fa-clock"></i> Lun - Dim: 06:30 - 21:00</p>
+                    </div>
+                </div>
+                <div class="footer-social">
+                    <h4>Suivez-nous</h4>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/nougatine_patisseriefine/" target="_blank" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://www.facebook.com/nougatinepatisseriefine" target="_blank" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://wa.me/2250777777663" target="_blank" aria-label="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear">2024</span> Nougatine. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top" aria-label="Retour en haut">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
